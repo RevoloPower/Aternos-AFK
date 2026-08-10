@@ -1,7 +1,7 @@
 {
   "bot-account": {
     "username": "bot",
-    "password": "abotpass2222",
+    "password": "12345678",
     "type": "microsoft"
   },
 
@@ -20,7 +20,7 @@
 
   "utils": {
     "auto-auth": {
-      "enabled": false,
+      "enabled": true,
       "password": "12345678"
     },
 
@@ -43,20 +43,25 @@
     },
 
     "chat-messages": {
-      "enabled": false,
+      "enabled": true,
       "repeat": true,
       "repeat-delay": 60,
 
       "messages": [
-        "I'm a regular player ",
-        "My owner is urFate_ ",
-        "I want be alone ",
-        "Visit my GitHub page! (urFate/Afk-Bot)"
+        "I'm a regular player , just kidding im a Bot haha . . . you get it right ?",
+        "My owner is MorFis , he punches me in the faces a couple times a day ",
+        "I want be alone dont bother with me",
+        "No one wants to play with me",
+        "I dont feel Life , Life feels me",
+        "Im a Bot i dont have feelings . . . . . or thats what they say.",
+        "i should be calm but i dont think i can",
+        "Kids today say 67 tree times a day , fun fact.",
+        "im saying random messages , you can ignore them or you can reply to them but i cant read chat haha ."
       ]
     },
 
     "chat-log": true,
-    "auto-reconnect": false,
-    "auto-reconnect-delay": 5000
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 10000
   }
 }
