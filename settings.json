@@ -1,13 +1,13 @@
 {
   "bot-account": {
     "username": "bot",
-    "password": "your_password",
+    "password": "abotpass2222",
     "type": "microsoft"
   },
 
   "server": {
-    "ip": "localhost",
-    "port": 25565,
+    "ip": "TheCrzVanillaSMP.aternos.me",
+    "port": 35537,
     "version": "1.19.3"
   },
 
